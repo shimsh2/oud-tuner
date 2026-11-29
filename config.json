@@ -24,5 +24,9 @@
   },
   "welcome": {
     "delayMs": 1500
+  },
+  "shop": {
+    "enabled": true,
+    "url": "https://everyday-vibestore-shop.fourthwall.com/search?q=OUD"
   }
 }
