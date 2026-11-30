@@ -12,7 +12,7 @@
     "onTuningPicked": true,
     "onAllStringsTuned": false,
     "minIntervalSec": 180,
-    "minSessionSec": 60,
+    "minSessionSec": 45,
     "maxPerDay": 1
   },
   "rating": {
