@@ -13,7 +13,7 @@
     "onAllStringsTuned": false,
     "minIntervalSec": 180,
     "minSessionSec": 60,
-    "maxPerDay": 8
+    "maxPerDay": 1
   },
   "rating": {
     "enabled": true,
