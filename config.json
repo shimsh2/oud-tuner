@@ -10,6 +10,7 @@
     "fromOpen": 3,
     "onSettingsClose": true,
     "onTuningPicked": true,
+    "onTuningsClose": true,
     "onAllStringsTuned": false,
     "minIntervalSec": 180,
     "minSessionSec": 45,
@@ -17,13 +18,19 @@
   },
   "rating": {
     "enabled": true,
-    "fromOpen": 3,
-    "everyOpens": 5,
-    "maxAsks": 3,
+    "fromOpen": 5,
+    "secondOpen": 20,
+    "maxAsks": 2,
+    "forceId": 0,
     "delayMs": 1500
   },
   "welcome": {
     "delayMs": 1500
+  },
+  "update": {
+    "_help": "Ask users to update: put a version (e.g. \"1.4.4\") – anyone below it sees an Update screen. \"\" = off. force: true = no Later button. Works from app 1.4.3 on.",
+    "minVersion": "",
+    "force": false
   },
   "shop": {
     "enabled": true,
