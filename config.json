@@ -6,7 +6,7 @@
     "bannerDelayMs": 300
   },
   "interstitial": {
-    "enabled": true,
+    "enabled": false,
     "fromOpen": 3,
     "onSettingsClose": true,
     "onTuningPicked": true,
