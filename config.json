@@ -33,7 +33,7 @@
     "force": false
   },
   "shop": {
-    "enabled": true,
+    "enabled": false,
     "url": "https://everyday-vibestore-shop.fourthwall.com/search?q=OUD"
   }
 }
