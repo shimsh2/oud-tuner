@@ -18,9 +18,10 @@
   },
   "rating": {
     "enabled": true,
-    "fromOpen": 5,
+    "fromOpen": 3,
     "secondOpen": 20,
-    "maxAsks": 2,
+    "maxAsks": 3,
+    "minSeconds": 13,
     "forceId": 0,
     "delayMs": 1500
   },
@@ -35,5 +36,9 @@
   "shop": {
     "enabled": false,
     "url": "https://everyday-vibestore-shop.fourthwall.com/search?q=OUD"
+  },
+  "feedback": {
+    "_help": "https form/page for Send feedback; empty = e-mail",
+    "url": ""
   }
 }
