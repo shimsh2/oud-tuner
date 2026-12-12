@@ -30,7 +30,7 @@
   },
   "update": {
     "_help": "Ask users to update: put a version (e.g. \"1.4.4\") – anyone below it sees an Update screen. \"\" = off. force: true = no Later button. Works from app 1.4.3 on.",
-    "minVersion": "1.4.10",
+    "minVersion": "1.4.13",
     "force": false
   },
   "shop": {
@@ -40,5 +40,64 @@
   "feedback": {
     "_help": "https form/page for Send feedback; empty = e-mail",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLScm8A90zUEhjeB_YGW8t7cIU7C6fIYL0w1hW8Vg_CIcDvzujA/viewform"
-  }
+  },
+  "popups": [
+    {
+      "id": "update-1413",
+      "action": "update",
+      "below": "1.4.13",
+      "minOpens": 1,
+      "afterDays": 0,
+      "times": 10,
+      "everyDays": 1,
+      "delayMs": 1500,
+      "text": {
+        "en": {
+          "title": "Update available",
+          "body": "An important fix is ready. Please update Oud Tuner for the best tuning.",
+          "button": "Update now"
+        },
+        "ar": {
+          "title": "تحديث متوفر",
+          "body": "إصلاح مهم أصبح جاهزاً. يرجى تحديث التطبيق لأفضل دوزان.",
+          "button": "حدّث الآن"
+        },
+        "tr": {
+          "title": "Güncelleme var",
+          "body": "Önemli bir düzeltme hazır. En iyi akort için lütfen uygulamayı güncelleyin.",
+          "button": "Şimdi güncelle"
+        },
+        "he": {
+          "title": "יש עדכון",
+          "body": "תיקון חשוב מוכן. כדאי לעדכן את האפליקציה לכיוון הכי טוב.",
+          "button": "לעדכן עכשיו"
+        },
+        "el": {
+          "title": "Διαθέσιμη ενημέρωση",
+          "body": "Μια σημαντική διόρθωση είναι έτοιμη. Ενημερώστε το Oud Tuner για το καλύτερο κούρδισμα.",
+          "button": "Ενημέρωση τώρα"
+        },
+        "es": {
+          "title": "Actualización disponible",
+          "body": "Hay una corrección importante. Actualiza Oud Tuner para afinar mejor.",
+          "button": "Actualizar ahora"
+        },
+        "fa": {
+          "title": "به‌روزرسانی موجود است",
+          "body": "یک اصلاح مهم آماده است. لطفاً برای بهترین کوک، Oud Tuner را به‌روز کنید.",
+          "button": "به‌روزرسانی"
+        },
+        "fr": {
+          "title": "Mise à jour disponible",
+          "body": "Un correctif important est prêt. Mettez à jour Oud Tuner pour le meilleur accordage.",
+          "button": "Mettre à jour"
+        },
+        "ru": {
+          "title": "Доступно обновление",
+          "body": "Готово важное исправление. Обновите Oud Tuner для лучшей настройки.",
+          "button": "Обновить"
+        }
+      }
+    }
+  ]
 }
