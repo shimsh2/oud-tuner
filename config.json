@@ -48,7 +48,7 @@
       "below": "1.4.13",
       "minOpens": 1,
       "afterDays": 0,
-      "times": 10,
+      "times": 1,
       "everyDays": 1,
       "delayMs": 1500,
       "text": {
