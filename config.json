@@ -3,7 +3,7 @@
   "ads": {
     "enabled": true,
     "fromOpen": 1,
-    "bannerDelayMs": 300
+    "bannerDelayMs": 1200
   },
   "interstitial": {
     "enabled": false,
