@@ -43,6 +43,69 @@
   },
   "popups": [
     {
+      "id": "test-1414",
+      "_help": "TEST only for app 1.4.14 (not released yet). REMOVE before releasing 1.4.14!",
+      "from": "1.4.14",
+      "action": "link",
+      "url": "https://everydayvibestore.com/collections/oud-vibes?utm_source=oud-tuner&utm_medium=app_popup&utm_campaign=pro15-test",
+      "image": "https://imgproxy.fourthwall.dev/5q0smoK0wkT4kRUV6C1hyk2asCBbUBxTO-JoKbC_kqU/rt:fill/w:422/sm:1/enc/bErb-Ce4zDNkWaaI/proA6glTqrTELUNF/qSfJKZqEZwsebgbI/K7rZbrIzNHDsZlUw/L_mlb5paMJ0MaQz_/96Oxg4zI6Lc-v9G8/f3DcfcerR4KgKkSo/s8fr2lkyX6EtLSGI/hswSaDNgThoDSyjB/qX0wwVV1HMscEwsN/TFMpSKUfgm2LGwJB/dKqJ1fbwOWuUS5Ly/8QBebIOyvYZUXiqN/SAWeuvV3k3qBovwt/fEsGl80USsQ.jpg",
+      "code": "PRO15",
+      "drawerHours": 24,
+      "icon": "🎁",
+      "minOpens": 1,
+      "afterDays": 0,
+      "times": 3,
+      "everyDays": 1,
+      "delayMs": 2000,
+      "text": {
+        "en": {
+          "title": "A special offer for oud lovers!",
+          "body": "Shirts and mugs designed for people who truly love the oud.\n\n✨ 15% off the whole collection ✨",
+          "button": "Shop with 15% off >>"
+        },
+        "he": {
+          "title": "מבצע מיוחד לחובבי עוד!",
+          "body": "חולצות וספלים בעיצוב מיוחד, למי שבאמת אוהב עוד.\n\n✨ 15% הנחה על כל הקולקציה ✨",
+          "button": "לקולקציה עם 15% הנחה >>"
+        },
+        "ar": {
+          "title": "عرض خاص لعشّاق العود!",
+          "body": "قمصان وأكواب بتصاميم خاصة لمن يحب العود حقاً.\n\n✨ خصم 15% على كل المجموعة ✨",
+          "button": "تسوّق بخصم 15% >>"
+        },
+        "tr": {
+          "title": "Ud severlere özel fırsat!",
+          "body": "Udu gerçekten sevenler için özel tasarım tişört ve kupalar.\n\n✨ Tüm koleksiyonda %15 indirim ✨",
+          "button": "%15 indirimle alışveriş >>"
+        },
+        "fa": {
+          "title": "پیشنهاد ویژه برای عاشقان عود!",
+          "body": "تی‌شرت و ماگ با طراحی ویژه، برای کسی که واقعاً عود را دوست دارد.\n\n✨ ۱۵٪ تخفیف روی کل مجموعه ✨",
+          "button": "خرید با ۱۵٪ تخفیف >>"
+        },
+        "el": {
+          "title": "Ειδική προσφορά για τους λάτρεις του ούτι!",
+          "body": "Μπλούζες και κούπες σχεδιασμένες για όσους αγαπούν πραγματικά το ούτι.\n\n✨ 15% έκπτωση σε όλη τη συλλογή ✨",
+          "button": "Αγορά με 15% έκπτωση >>"
+        },
+        "fr": {
+          "title": "Offre spéciale pour les amoureux du oud !",
+          "body": "Des t-shirts et des mugs pensés pour ceux qui aiment vraiment le oud.\n\n✨ -15 % sur toute la collection ✨",
+          "button": "Profiter de -15 % >>"
+        },
+        "es": {
+          "title": "¡Oferta especial para amantes del oud!",
+          "body": "Camisetas y tazas diseñadas para quienes aman de verdad el oud.\n\n✨ 15% de descuento en toda la colección ✨",
+          "button": "Comprar con 15% menos >>"
+        },
+        "ru": {
+          "title": "Специальное предложение для любителей уда!",
+          "body": "Футболки и кружки, созданные для тех, кто по-настоящему любит уд.\n\n✨ Скидка 15% на всю коллекцию ✨",
+          "button": "Купить со скидкой 15% >>"
+        }
+      }
+    },
+    {
       "id": "update-1413",
       "action": "update",
       "below": "1.4.13",
