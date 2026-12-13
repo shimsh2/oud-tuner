@@ -101,72 +101,73 @@
     },
     {
       "id": "pro15",
-      "_help": "Oud Vibes 15% promo, once per user. Two entries with the same id = OR: tuned before, OR 4+ opens. Seen once = both done.",
+      "_help": "Oud Vibes 15% promo, once per user, opens > 4. 1.4.14+: picture/copy box/24h gift tab; older: code in text.",
       "action": "link",
       "url": "https://everydayvibestore.com/collections/oud-vibes?utm_source=oud-tuner&utm_medium=app_popup&utm_campaign=pro15",
       "icon": "🎁",
-      "afterDays": 1,
       "times": 1,
       "delayMs": 2500,
-      "used": true,
-      "minOpens": 1,
       "text": {
         "en": {
           "title": "A special offer for oud lovers!",
-          "body": "Shirts and mugs designed for people who truly love the oud.\n\n✨ 15% off the whole collection ✨\n\nCoupon code: PRO15",
+          "body": "Shirts and mugs designed for people who truly love the oud.\n\n✨ 15% off the whole collection ✨",
           "button": "Shop with 15% off >>"
         },
         "he": {
           "title": "מבצע מיוחד לחובבי עוד!",
-          "body": "חולצות וספלים בעיצוב מיוחד, למי שבאמת אוהב עוד.\n\n✨ 15% הנחה על כל הקולקציה ✨\n\nקוד קופון: PRO15",
+          "body": "חולצות וספלים בעיצוב מיוחד, למי שבאמת אוהב עוד.\n\n✨ 15% הנחה על כל הקולקציה ✨",
           "button": "לקולקציה עם 15% הנחה >>"
         },
         "ar": {
           "title": "عرض خاص لعشّاق العود!",
-          "body": "قمصان وأكواب بتصاميم خاصة لمن يحب العود حقاً.\n\n✨ خصم 15% على كل المجموعة ✨\n\nكود الخصم: PRO15",
+          "body": "قمصان وأكواب بتصاميم خاصة لمن يحب العود حقاً.\n\n✨ خصم 15% على كل المجموعة ✨",
           "button": "تسوّق بخصم 15% >>"
         },
         "tr": {
           "title": "Ud severlere özel fırsat!",
-          "body": "Udu gerçekten sevenler için özel tasarım tişört ve kupalar.\n\n✨ Tüm koleksiyonda %15 indirim ✨\n\nKupon kodu: PRO15",
+          "body": "Udu gerçekten sevenler için özel tasarım tişört ve kupalar.\n\n✨ Tüm koleksiyonda %15 indirim ✨",
           "button": "%15 indirimle alışveriş >>"
         },
         "fa": {
           "title": "پیشنهاد ویژه برای عاشقان عود!",
-          "body": "تی‌شرت و ماگ با طراحی ویژه، برای کسی که واقعاً عود را دوست دارد.\n\n✨ ۱۵٪ تخفیف روی کل مجموعه ✨\n\nکد تخفیف: PRO15",
+          "body": "تی‌شرت و ماگ با طراحی ویژه، برای کسی که واقعاً عود را دوست دارد.\n\n✨ ۱۵٪ تخفیف روی کل مجموعه ✨",
           "button": "خرید با ۱۵٪ تخفیف >>"
         },
         "el": {
           "title": "Ειδική προσφορά για τους λάτρεις του ούτι!",
-          "body": "Μπλούζες και κούπες σχεδιασμένες για όσους αγαπούν πραγματικά το ούτι.\n\n✨ 15% έκπτωση σε όλη τη συλλογή ✨\n\nΚωδικός κουπονιού: PRO15",
+          "body": "Μπλούζες και κούπες σχεδιασμένες για όσους αγαπούν πραγματικά το ούτι.\n\n✨ 15% έκπτωση σε όλη τη συλλογή ✨",
           "button": "Αγορά με 15% έκπτωση >>"
         },
         "fr": {
           "title": "Offre spéciale pour les amoureux du oud !",
-          "body": "Des t-shirts et des mugs pensés pour ceux qui aiment vraiment le oud.\n\n✨ -15 % sur toute la collection ✨\n\nCode promo : PRO15",
+          "body": "Des t-shirts et des mugs pensés pour ceux qui aiment vraiment le oud.\n\n✨ -15 % sur toute la collection ✨",
           "button": "Profiter de -15 % >>"
         },
         "es": {
           "title": "¡Oferta especial para amantes del oud!",
-          "body": "Camisetas y tazas diseñadas para quienes aman de verdad el oud.\n\n✨ 15% de descuento en toda la colección ✨\n\nCódigo de cupón: PRO15",
+          "body": "Camisetas y tazas diseñadas para quienes aman de verdad el oud.\n\n✨ 15% de descuento en toda la colección ✨",
           "button": "Comprar con 15% menos >>"
         },
         "ru": {
           "title": "Специальное предложение для любителей уда!",
-          "body": "Футболки и кружки, созданные для тех, кто по-настоящему любит уд.\n\n✨ Скидка 15% на всю коллекцию ✨\n\nПромокод: PRO15",
+          "body": "Футболки и кружки, созданные для тех, кто по-настоящему любит уд.\n\n✨ Скидка 15% на всю коллекцию ✨",
           "button": "Купить со скидкой 15% >>"
         }
-      }
+      },
+      "minOpens": 5,
+      "afterDays": 0,
+      "from": "1.4.14",
+      "image": "https://shimsh2.github.io/oud-tuner/promo/oud-mugs.jpg",
+      "code": "PRO15",
+      "drawerHours": 24
     },
     {
       "id": "pro15",
       "action": "link",
       "url": "https://everydayvibestore.com/collections/oud-vibes?utm_source=oud-tuner&utm_medium=app_popup&utm_campaign=pro15",
       "icon": "🎁",
-      "afterDays": 1,
       "times": 1,
       "delayMs": 2500,
-      "minOpens": 4,
       "text": {
         "en": {
           "title": "A special offer for oud lovers!",
@@ -213,7 +214,10 @@
           "body": "Футболки и кружки, созданные для тех, кто по-настоящему любит уд.\n\n✨ Скидка 15% на всю коллекцию ✨\n\nПромокод: PRO15",
           "button": "Купить со скидкой 15% >>"
         }
-      }
+      },
+      "minOpens": 5,
+      "afterDays": 0,
+      "below": "1.4.14"
     }
   ],
   "rewardStrip": {
