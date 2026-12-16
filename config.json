@@ -23,7 +23,12 @@
     "maxAsks": 3,
     "minSeconds": 13,
     "forceId": 0,
-    "delayMs": 1500
+    "delayMs": 1500,
+    "minOpens": 4,
+    "delaySec": 6,
+    "gap2Days": 30,
+    "gap3Days": 90,
+    "minOpensBetween": 10
   },
   "welcome": {
     "delayMs": 1500
